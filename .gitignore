@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sensitive data — never commit real CAS files or generated reports
+*.pdf
+*.xlsx
+!examples/*.xlsx
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Env files
+.env
