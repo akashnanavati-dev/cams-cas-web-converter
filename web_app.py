@@ -5,7 +5,7 @@ import pandas as pd
 
 import casparser
 
-from CAMS_CAS_To_Excel_App import CAMSCASConverter
+from cams_converter_core import CAMSCASConverter
 
 
 st.set_page_config(
@@ -57,10 +57,8 @@ if uploaded:
                 temp_pdf.close()
 
 
-                # Create converter object without Tkinter
-                converter = CAMSCASConverter.__new__(
-                    CAMSCASConverter
-                )
+                # Create converter object (no tkinter dependency now)
+                converter = CAMSCASConverter()
 
 
                 # IMPORTANT:
